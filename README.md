@@ -17,7 +17,7 @@ https://github.com/user-attachments/assets/a8d31f38-1431-45d5-bde1-ea1b3ae140aa
 | Part | Notes |
 |---|---|
 | [LILYGO T-Display-S3](https://github.com/Xinyuan-LilyGO/T-Display-S3) | ESP32-S3 with a 1.9" ST7789 LCD (320 × 170 px, 8-bit parallel bus), two buttons, built-in LiPo charging over USB-C |
-| LiPo battery, 3.7 V | Planned: small and light enough for a hair clip (around 600 mAh, max. ~6 mm thick). The board needs a JST-GH 1.25 mm connector. |
+| LiPo battery, 3.7 V (EEMB 502030, 250 mAh) | Small and light enough for a hair clip. The board needs a JST-GH 1.25 mm connector. |
 | 3D-printed case | Planned: replaces an acrylic back plate, holds the clip, the board and the battery |
 | Metal clip blank, pearls, flowers | Decoration on the front rim of the case |
 
